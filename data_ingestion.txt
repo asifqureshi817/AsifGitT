@@ -3,4 +3,8 @@ master heer baby, let me also contribute to the project
 
 
 I am fixing the bug
+<<<<<<< HEAD
 I am ingesting batch data
+=======
+I am ingesting big batch data
+>>>>>>> rebase_feat
