@@ -2,9 +2,7 @@ Hi, Hey Iam ingesting data
 master heer baby, let me also contribute to the project
 
 
-I am fixing the bug
-<<<<<<< HEAD
-I am ingesting batch data
-=======
-I am ingesting big batch data
->>>>>>> rebase_feat
+I am fixing the bug.
+I am ingesting batch data.
+I am ingesting big batch data.
+Bug Fixed.
